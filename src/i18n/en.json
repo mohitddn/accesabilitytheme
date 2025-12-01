@@ -1,0 +1,12 @@
+{
+  "welcome": "Welcome",
+  "dashboard": "Dashboard",
+  "users": "Users",
+  "settings": "Settings",
+  "theme": "Theme",
+  "language": "Language",
+  "logout": "Logout",
+  "home_title": "Dashboard Overview",
+  "users_title": "User Management",
+  "settings_title": "Application Settings"
+}

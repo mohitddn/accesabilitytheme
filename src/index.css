@@ -1,0 +1,74 @@
+/* Tailwind v4 single import */
+@import "tailwindcss";
+
+/* CSS variables for themeing */
+
+/* 🌞 Light Mode */
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+
+  /* Sidebar Light */
+  --sidebar-bg: #6d28d9; /* purple */
+  --sidebar-text: #ffffff;
+
+    --menu-active-bg: #ffffff;
+  --menu-active-text: #000000;
+
+}
+
+/* 🌑 Dark Mode */
+.dark {
+  --bg: #1a1a1a;
+  --text: #ffffff;
+
+  /* Sidebar Dark */
+  --sidebar-bg: #0f0f0f;      /* ← DARK sidebar background */
+  --sidebar-text: #e5e5e5;    /* light gray text */
+
+   --menu-active-bg: #ffffff;
+  --menu-active-text: #000000;
+}
+
+/* Theme color classes (apply to <html> as class) */
+.theme-purple {
+  --accent: #6d28d9;
+  --sidebar-bg: #6d28d9;
+} 
+.theme-red {
+  --accent: #ef4444;
+  --sidebar-bg: #dc2626;
+}
+.theme-blue {
+  --accent: #3b82f6;
+  --sidebar-bg: #2563eb;
+}
+.theme-green {
+  --accent: #10b981;
+  --sidebar-bg: #059669;
+}
+.theme-gray {
+  --accent: #9ca3af;
+  --sidebar-bg: #374151;
+}
+
+ 
+.theme-purple.dark { --sidebar-bg: #1a1a1a; }
+
+.theme-red.dark { --sidebar-bg: #1a1a1a; } 
+.theme-blue.dark { --sidebar-bg: #1a1a1a; } 
+.theme-green.dark { --sidebar-bg: #1a1a1a; } 
+.theme-gray.dark { --sidebar-bg: #1a1a1a; } 
+
+/* convenience classes */
+.bg-var { background: var(--bg); }  
+.text-var { color: var(--text); }
+.card-var { background: var(--card); color: var(--text); }
+.accent-bg { background: var(--accent); color: white; }
+.sidebar-bg { background: var(--sidebar-bg); color: var(--sidebar-text); }
+
+/* smooth transitions for theme changes */
+:root, .dark, .theme-purple, .theme-red, .theme-blue, .theme-green, .theme-gray {
+  transition: background-color 220ms ease, color 220ms ease, border-color 220ms ease;
+}
+aside {border-right: 1px solid #ffffff;}
